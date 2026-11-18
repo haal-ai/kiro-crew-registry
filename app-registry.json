@@ -1,0 +1,140 @@
+[
+  {
+    "name": "asset-bridge",
+    "repo": "https://github.com/haal-ai/kiro-crew-asset-bridge.git",
+    "gitUrl": "https://github.com/haal-ai/kiro-crew-asset-bridge.git",
+    "branch": "next"
+  },
+  {
+    "name": "brain",
+    "repo": "https://github.com/haal-ai/kiro-crew-brain.git",
+    "gitUrl": "https://github.com/haal-ai/kiro-crew-brain.git",
+    "branch": "next"
+  },
+  {
+    "name": "canvas",
+    "repo": "https://github.com/haal-ai/kiro-crew-canvas.git",
+    "gitUrl": "https://github.com/haal-ai/kiro-crew-canvas.git",
+    "branch": "next"
+  },
+  {
+    "name": "code-health",
+    "repo": "https://github.com/haal-ai/kiro-crew-code-health.git",
+    "gitUrl": "https://github.com/haal-ai/kiro-crew-code-health.git",
+    "branch": "next"
+  },
+  {
+    "name": "confluence-publisher",
+    "repo": "https://github.com/haal-ai/kiro-crew-confluence-publisher.git",
+    "gitUrl": "https://github.com/haal-ai/kiro-crew-confluence-publisher.git",
+    "branch": "next"
+  },
+  {
+    "name": "history-bench",
+    "repo": "https://github.com/haal-ai/kiro-crew-history-bench.git",
+    "gitUrl": "https://github.com/haal-ai/kiro-crew-history-bench.git",
+    "branch": "next"
+  },
+  {
+    "name": "idea-intake",
+    "repo": "https://github.com/haal-ai/kiro-crew-idea-intake.git",
+    "gitUrl": "https://github.com/haal-ai/kiro-crew-idea-intake.git",
+    "branch": "next"
+  },
+  {
+    "name": "initiatives",
+    "repo": "https://github.com/haal-ai/kiro-crew-initiatives.git",
+    "gitUrl": "https://github.com/haal-ai/kiro-crew-initiatives.git",
+    "branch": "next"
+  },
+  {
+    "name": "kiro-crew-hello",
+    "repo": "https://github.com/haal-ai/kiro-crew-hello.git",
+    "gitUrl": "https://github.com/haal-ai/kiro-crew-hello.git",
+    "branch": "next"
+  },
+  {
+    "name": "local-review-sage",
+    "repo": "https://github.com/haal-ai/kiro-crew-local-review-sage.git",
+    "gitUrl": "https://github.com/haal-ai/kiro-crew-local-review-sage.git",
+    "branch": "next"
+  },
+  {
+    "name": "obaa",
+    "repo": "https://github.com/haal-ai/kiro-crew-obaa.git",
+    "gitUrl": "https://github.com/haal-ai/kiro-crew-obaa.git",
+    "branch": "next"
+  },
+  {
+    "name": "onboarding",
+    "repo": "https://github.com/haal-ai/kiro-crew-onboarding.git",
+    "gitUrl": "https://github.com/haal-ai/kiro-crew-onboarding.git",
+    "branch": "next"
+  },
+  {
+    "name": "personal-hub",
+    "repo": "https://github.com/haal-ai/kiro-crew-personal-agi.git",
+    "gitUrl": "https://github.com/haal-ai/kiro-crew-personal-agi.git",
+    "branch": "next"
+  },
+  {
+    "name": "presentation-forge",
+    "repo": "https://github.com/haal-ai/kiro-crew-presentation-forge.git",
+    "gitUrl": "https://github.com/haal-ai/kiro-crew-presentation-forge.git",
+    "branch": "next"
+  },
+  {
+    "name": "registry-management",
+    "repo": "https://github.com/haal-ai/kiro-crew-registry-management.git",
+    "gitUrl": "https://github.com/haal-ai/kiro-crew-registry-management.git",
+    "branch": "next"
+  },
+  {
+    "name": "reverse-sdd",
+    "repo": "https://github.com/haal-ai/kiro-crew-reverse-sdd.git",
+    "gitUrl": "https://github.com/haal-ai/kiro-crew-reverse-sdd.git",
+    "branch": "next"
+  },
+  {
+    "name": "team-hub",
+    "repo": "https://github.com/haal-ai/kiro-crew-team-hub.git",
+    "gitUrl": "https://github.com/haal-ai/kiro-crew-team-hub.git",
+    "branch": "next"
+  },
+  {
+    "name": "traincast",
+    "repo": "https://github.com/haal-ai/kiro-crew-traincast.git",
+    "gitUrl": "https://github.com/haal-ai/kiro-crew-traincast.git",
+    "branch": "next"
+  },
+  {
+    "name": "virtual-product-animator",
+    "repo": "https://github.com/haal-ai/kiro-crew-virtual-product-animator.git",
+    "gitUrl": "https://github.com/haal-ai/kiro-crew-virtual-product-animator.git",
+    "branch": "next"
+  },
+  {
+    "name": "virtual-support-engineer",
+    "repo": "https://github.com/haal-ai/kiro-crew-virtual-support-engineer.git",
+    "gitUrl": "https://github.com/haal-ai/kiro-crew-virtual-support-engineer.git",
+    "branch": "next"
+  },
+  {
+    "name": "virtual-working-engineer",
+    "repo": "https://github.com/haal-ai/kiro-crew-virtual-working-engineer.git",
+    "gitUrl": "https://github.com/haal-ai/kiro-crew-virtual-working-engineer.git",
+    "branch": "next"
+  },
+  {
+    "name": "vuln-radar",
+    "repo": "https://github.com/haal-ai/kiro-crew-vuln-radar.git",
+    "gitUrl": "https://github.com/haal-ai/kiro-crew-vuln-radar.git",
+    "branch": "next"
+  },
+  {
+    "name": "workspace-switcher",
+    "repo": "https://github.com/haal-ai/kiro-crew-solutions.git",
+    "gitUrl": "https://github.com/haal-ai/kiro-crew-solutions.git",
+    "branch": "next"
+  }
+]

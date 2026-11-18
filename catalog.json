@@ -1,0 +1,94 @@
+[
+  {
+    "name": "asset-bridge",
+    "repo": "https://github.com/haal-ai/kiro-crew-asset-bridge.git"
+  },
+  {
+    "name": "brain",
+    "repo": "https://github.com/haal-ai/kiro-crew-brain.git"
+  },
+  {
+    "name": "canvas",
+    "repo": "https://github.com/haal-ai/kiro-crew-canvas.git"
+  },
+  {
+    "name": "code-health",
+    "repo": "https://github.com/haal-ai/kiro-crew-code-health.git"
+  },
+  {
+    "name": "confluence-publisher",
+    "repo": "https://github.com/haal-ai/kiro-crew-confluence-publisher.git"
+  },
+  {
+    "name": "history-bench",
+    "repo": "https://github.com/haal-ai/kiro-crew-history-bench.git"
+  },
+  {
+    "name": "idea-intake",
+    "repo": "https://github.com/haal-ai/kiro-crew-idea-intake.git"
+  },
+  {
+    "name": "initiatives",
+    "repo": "https://github.com/haal-ai/kiro-crew-initiatives.git"
+  },
+  {
+    "name": "kiro-crew-hello",
+    "repo": "https://github.com/haal-ai/kiro-crew-hello.git"
+  },
+  {
+    "name": "local-review-sage",
+    "repo": "https://github.com/haal-ai/kiro-crew-local-review-sage.git"
+  },
+  {
+    "name": "obaa",
+    "repo": "https://github.com/haal-ai/kiro-crew-obaa.git"
+  },
+  {
+    "name": "onboarding",
+    "repo": "https://github.com/haal-ai/kiro-crew-onboarding.git"
+  },
+  {
+    "name": "personal-hub",
+    "repo": "https://github.com/haal-ai/kiro-crew-personal-agi.git"
+  },
+  {
+    "name": "presentation-forge",
+    "repo": "https://github.com/haal-ai/kiro-crew-presentation-forge.git"
+  },
+  {
+    "name": "registry-management",
+    "repo": "https://github.com/haal-ai/kiro-crew-registry-management.git"
+  },
+  {
+    "name": "reverse-sdd",
+    "repo": "https://github.com/haal-ai/kiro-crew-reverse-sdd.git"
+  },
+  {
+    "name": "team-hub",
+    "repo": "https://github.com/haal-ai/kiro-crew-team-hub.git"
+  },
+  {
+    "name": "traincast",
+    "repo": "https://github.com/haal-ai/kiro-crew-traincast.git"
+  },
+  {
+    "name": "virtual-product-animator",
+    "repo": "https://github.com/haal-ai/kiro-crew-virtual-product-animator.git"
+  },
+  {
+    "name": "virtual-support-engineer",
+    "repo": "https://github.com/haal-ai/kiro-crew-virtual-support-engineer.git"
+  },
+  {
+    "name": "virtual-working-engineer",
+    "repo": "https://github.com/haal-ai/kiro-crew-virtual-working-engineer.git"
+  },
+  {
+    "name": "vuln-radar",
+    "repo": "https://github.com/haal-ai/kiro-crew-vuln-radar.git"
+  },
+  {
+    "name": "workspace-switcher",
+    "repo": "https://github.com/haal-ai/kiro-crew-solutions.git"
+  }
+]
