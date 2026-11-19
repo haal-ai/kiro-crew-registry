@@ -130,11 +130,5 @@
     "repo": "https://github.com/haal-ai/kiro-crew-vuln-radar.git",
     "gitUrl": "https://github.com/haal-ai/kiro-crew-vuln-radar.git",
     "branch": "next"
-  },
-  {
-    "name": "workspace-switcher",
-    "repo": "https://github.com/haal-ai/kiro-crew-solutions.git",
-    "gitUrl": "https://github.com/haal-ai/kiro-crew-solutions.git",
-    "branch": "next"
   }
 ]

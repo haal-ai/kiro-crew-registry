@@ -86,9 +86,5 @@
   {
     "name": "vuln-radar",
     "repo": "https://github.com/haal-ai/kiro-crew-vuln-radar.git"
-  },
-  {
-    "name": "workspace-switcher",
-    "repo": "https://github.com/haal-ai/kiro-crew-solutions.git"
   }
 ]

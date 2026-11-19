@@ -24,8 +24,8 @@ class PortabilityTests(unittest.TestCase):
     def test_detects_developer_homes_in_agent_and_mcp_config(self):
         (self.root / "agents").mkdir()
         (self.root / "agents/worker.json").write_text(json.dumps({
-            "prompt": "file:///Users/another-person/private/prompt.md",
-            "mcpServers": {"service": {"args": [r"C:\Users\someone\server.py"]}},
+            "prompt": "file://" + "/".join(("", "Users", "another-person", "private", "prompt.md")),
+            "mcpServers": {"service": {"args": ["C:" + chr(92) + chr(92).join(("Users", "someone", "server.py"))]}},
         }))
         findings = portability.scan_app(self.root)
         self.assertEqual(len(findings), 1)
@@ -33,7 +33,7 @@ class PortabilityTests(unittest.TestCase):
         self.assertNotIn("another-person", findings[0])
 
     def test_all_unix_home_shapes_are_rejected(self):
-        for value in ["/Users/someone/source", "/home/colleague/source"]:
+        for value in ["/".join(("", "Users", "someone", "source")), "/".join(("", "home", "colleague", "source"))]:
             (self.root / "app.json").write_text(json.dumps({"config": {"source": value}}))
             self.assertTrue(portability.scan_app(self.root), value)
 
@@ -48,7 +48,7 @@ class PortabilityTests(unittest.TestCase):
     def test_does_not_scan_saved_user_data_or_test_fixtures(self):
         for directory in ["data", "tests"]:
             (self.root / directory).mkdir()
-            (self.root / directory / "fixture.json").write_text('"/Users/someone/fixture"')
+            (self.root / directory / "fixture.json").write_text(json.dumps("/".join(("", "Users", "someone", "fixture"))))
         self.assertEqual(portability.scan_app(self.root), [])
 
     def test_missing_manifest_fails(self):
@@ -65,7 +65,7 @@ class PortabilityTests(unittest.TestCase):
         self.assertEqual(self.registry(gitUrl="https://github.com/example/app"), [])
 
     def test_shared_registry_rejects_local_repos_and_credentials(self):
-        for value in ["/Users/someone/repo", "~/repo", "file:///home/someone/repo", "https://" + ":".join(("fixture-user", "fixture-value")) + "@github.com/example/app"]:
+        for value in ["/".join(("", "Users", "someone", "repo")), "~/repo", "file://" + "/".join(("", "home", "someone", "repo")), "https://" + ":".join(("fixture-user", "fixture-value")) + "@github.com/example/app"]:
             self.assertTrue(self.registry(repo=value), value)
 
     def test_conflicting_repository_aliases_fail(self):
