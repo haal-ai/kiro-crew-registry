@@ -81,7 +81,6 @@ repair app code, or change an existing installation.
 | `virtual-support-engineer` | `haal-ai/kiro-crew-virtual-support-engineer` |
 | `virtual-working-engineer` | `haal-ai/kiro-crew-virtual-working-engineer` |
 | `vuln-radar` | `haal-ai/kiro-crew-vuln-radar` |
-| `workspace-switcher` | `haal-ai/kiro-crew-solutions` |
 
 Registry Management uses the app ID `registry-management`. A renamed app needs an
 explicit installed-state and trust migration; a new name does not move old data.
